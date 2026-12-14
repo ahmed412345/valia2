@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>A Birthday Surprise</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="background">
+  <div class="stars"></div>
+  <div class="moon"></div>
+</div>
+
+<!-- PASSWORD PAGE -->
+<section id="login" class="page active">
+  <div class="glass-card">
+    <div class="top-icon">✧</div>
+    <p class="eyebrow">A LITTLE SECRET FOR YOU</p>
+    <h1>Something Special<br><span>Is Waiting...</span></h1>
+    <p class="subtitle">هناك مفاجأة صغيرة لا يعرف سرها إلا أنتِ...</p>
+
+    <div class="lock-icon">♕</div>
+
+    <div class="input-area">
+      <input type="password" id="password"
+        placeholder="اكتبي كلمة السر هنا"
+        autocomplete="off">
+      <button id="unlockBtn">UNLOCK MY SURPRISE <span>✦</span></button>
+    </div>
+
+    <p id="error"></p>
+    <div class="bottom-note">MADE WITH LOVE ♡</div>
+  </div>
+</section>
+
+<!-- BIRTHDAY PAGE -->
+<section id="birthday" class="page">
+
+  <div class="birthday-content">
+    <div class="gold-label">✦ TODAY IS ALL ABOUT YOU ✦</div>
+
+    <h1 class="birthday-heading">
+      Happy Birthday
+      <span>Beautiful Soul ♡</span>
+    </h1>
+
+    <p class="birthday-subtitle">
+      Your special moment has finally arrived...
+    </p>
+
+    <div class="cake-scene">
+
+      <div class="spotlight"></div>
+
+      <div class="arrow-container">
+        <span class="arrow-text">CLICK HERE!</span>
+        <span class="arrow">➜</span>
+      </div>
+
+      <button class="cake-button" id="cakeButton" aria-label="افتحي المفاجأة">
+        <div class="cake">
+          <div class="flame"></div>
+          <div class="candle"></div>
+
+          <div class="top-layer">
+            <div class="cream"></div>
+            <div class="berry berry1"></div>
+            <div class="berry berry2"></div>
+            <div class="berry berry3"></div>
+          </div>
+
+          <div class="middle-layer">
+            <div class="drip"></div>
+          </div>
+
+          <div class="bottom-layer">
+            <div class="cake-decoration"></div>
+          </div>
+
+          <div class="plate"></div>
+        </div>
+      </button>
+
+      <p class="cake-hint" id="cakeHint">
+        اضغطي على التورتة لبدء الاحتفال ✨
+      </p>
+    </div>
+
+    <!-- HIDDEN MESSAGE -->
+    <div class="surprise-message" id="surpriseMessage">
+
+      <div class="message-decoration">✧ ✦ ✧</div>
+
+      <h2>كل سنة وانتي طيبه ياا باشا❤️</h2>
+
+      <p>
+       حبيت أعملك حاجة مختلفة وأعرفك إني عملتلك المفاجأة دي مخصوص عشانك، ويارب تعجبك وتفرحي بيها ❤️
+كل سنة وإنتِ طيبة، وعقبال سنين كتير حلوة، وتفضلي دايمًا مبسوطة وناجحة، وتحققي كل اللي نفسك فيه. ❤️🎂
+        <br><br>
+        سنة جديدة، وأحلام جديدة، وفرحة متخلصش...
+        <br>
+        <strong>Happy Birthday To You! ♡</strong>
+      </p>
+
+      <div class="message-decoration">♡ ✨ ♡</div>
+
+    </div>
+
+    <!-- COUNTER -->
+    <div class="countdown-section" id="countdownSection">
+
+      <p class="countdown-heading">COUNTING DOWN TO YOUR NEXT MAGIC DAY</p>
+
+      <div class="countdown">
+        <div class="time-box">
+          <strong id="days">00</strong>
+          <span>Days</span>
+        </div>
+        <div class="time-box">
+          <strong id="hours">00</strong>
+          <span>Hours</span>
+        </div>
+        <div class="time-box">
+          <strong id="minutes">00</strong>
+          <span>Minutes</span>
+        </div>
+        <div class="time-box">
+          <strong id="seconds">00</strong>
+          <span>Seconds</span>
+        </div>
+      </div>
+
+      <div class="age">
+        <span>Another beautiful year of life</span>
+        <strong id="age">21</strong>
+        <span>YEARS OF MAGIC ✦</span>
+      </div>
+
+    </div>
+
+    <footer>DESIGNED ESPECIALLY FOR YOU ♡</footer>
+  </div>
+</section>
+
+<button id="musicButton" class="music-button">♫</button>
+
+<div id="effects"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
